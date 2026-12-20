@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey folks, I'm EmberRaven15 📝
 
-<!--
-**EmberRaven15/EmberRaven15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Always tinkering. Site reliability engineer.
 
-Here are some ideas to get you started:
+> Hey — Site reliability engineer | TypeScript | learning Spanish | fantasy books 🍕 💡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** Python & PyTorch, JavaScript, TypeScript & Node.js, Python & Django, JavaScript & Node.js
+
+### Off the clock
+
+- ⚡ I learned Git before I learned HTML.
+
+### Away from the keyboard
+
+- Big on history
+- Happiest with a coffee and a blank page
+
+### About me
+
+- 🔭 Currently building a tool that scratches my own itch
+- 💬 Ask me about web performance
+- 🌱 Learning Finnish and Arabic
+
+### Currently
+
+- 🔨 Building a Rust rewrite of something
+- 🧪 Exploring CLI design
+- 📚 Learning Haskell and R
+
+_That's all for now — have a great day._
